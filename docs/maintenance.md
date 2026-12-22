@@ -22,6 +22,8 @@ with `gh api repos/OWNER/NAME --jq '.full_name, .visibility'` before linking
 it, and link only public repositories. Fiscal Fox lives in the private
 `synctune-finance/fiscal-fox` repository, so its source stays unlinked.
 Update the company directory on `synctune.it` when changing branch entries.
+FIRE Tools has its own website at `https://fire-tools-inc.synctune.it`; the demo
+is at `/demo/`.
 
 When a project has a working live app, demo or website, link it first and the
 source second, inside a `<div class="card-links">`. Mark archived repositories
