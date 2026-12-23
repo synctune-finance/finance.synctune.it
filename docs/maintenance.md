@@ -2,7 +2,9 @@
 
 ## Edit the page
 
-The complete branch site lives in `index.html`. Edit its project entries,
+The complete branch site lives in `index.html`, with the privacy and cookie
+policy in `privacy.html`. Update the policy before the site stores data or loads
+anything from another host. Edit its project entries,
 descriptions, availability labels and links directly. There is no content API,
 JavaScript or generator.
 
@@ -22,7 +24,7 @@ with `gh api repos/OWNER/NAME --jq '.full_name, .visibility'` before linking
 it, and link only public repositories. Fiscal Fox lives in the private
 `synctune-finance/fiscal-fox` repository, so its source stays unlinked.
 Update the company directory on `synctune.it` when changing branch entries.
-FIRE Tools has its own website at `https://fire-tools-inc.synctune.it`; the demo
+FIRE Tools has its own website at `https://fire-tools.synctune.it`; the demo
 is at `/demo/`.
 
 When a project has a working live app, demo or website, link it first and the
